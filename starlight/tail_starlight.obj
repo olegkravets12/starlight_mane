@@ -1,6 +1,6 @@
 # Blender 5.2.3 LTS
 # www.blender.org
-mtllib tail.mtl
+mtllib tail_starlight.mtl
 o tail_starlight
 v 3.630870 12.815825 -27.034882
 v 3.599439 13.079603 -27.005924
